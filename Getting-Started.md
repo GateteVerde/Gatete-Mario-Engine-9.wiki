@@ -1,7 +1,16 @@
-First of all. You need a copy of GameMaker Studio 2, you can get it at the YoYoGames or Steam websites
+# __**BEFORE USING**__
 
-Once you get a copy, head to the repository page and find 'Download ZIP' to get a copy of the files on the framework.
+First of all. You need a copy of GameMaker Studio 2, you can download it at the GameMaker website or at Steam
+
+* https://gamemaker.io/get
+* https://store.steampowered.com/app/1670460/GameMaker/
+
+You will need an account in GameMaker to use the program, make sure to create one after downloading it.
+
+# __**DOWNLOADING THE ENGINE**__
+
+Once you have GameMaker installed on your machine, refer to the image below.
 
 ![imagen](https://user-images.githubusercontent.com/15959989/222956931-7ab6c2d0-846b-46b4-b7a5-61a81529dcb6.png)
 
-You can also use a git client to clone the project files, I personally recommend using a client.
+You can download the files as a .ZIP file or you can directly clone the files into your machine if you use a Git Client. (I personally recommend using a Git Client to download the files)
