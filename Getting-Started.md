@@ -7,7 +7,7 @@ First of all. You need a copy of GameMaker Studio 2, you can download it at the 
 
 You will need an account in GameMaker to use the program, make sure to create one after downloading it.
 
-# __**DOWNLOADING THE ENGINE**__
+# __**DOWNLOADING THE FRAMEWORK**__
 
 Once you have GameMaker installed on your machine, refer to the image below.
 
