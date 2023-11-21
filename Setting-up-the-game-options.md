@@ -23,6 +23,9 @@ If set to true, Mario can take up more than 1 hit to die and cannot turn into Sm
 `global.hp = 3`
 This is the hit points Mario will have at the start of the level, in any case hit points will be higher than the value set in `global.hp_max`.
 
+`global.combo_reset = [false/true]`
+If this is set to true. All chain combos will reset when you get a 1-UP
+
 `global.enemy_to_coin = [false/true]`
 If this is set to true. Every enemy hit with a fireball will be turned into a coin.
 
