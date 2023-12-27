@@ -43,8 +43,8 @@ Backgrounds go in this layer, you can add a max of 3 backgrounds (or more if you
 
 **Background_0** is the main background, use **Background_1** or **Background_2** for extra background decorations. If you wish, you can apply a effect into the background at the inspector window.
 
-## __**Foreground Layers**__
-Two extra layers can be applied to the room, you will find more info at the following two objects:
+### __**Foreground Layers**__
+Two extra layers can be applied to the room, refer to the info found in the following objects to see how to set them up:
 
 * obj_tilelayermanager
 * obj_tilelayermanager_front
