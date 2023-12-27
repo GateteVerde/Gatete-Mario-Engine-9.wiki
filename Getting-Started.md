@@ -14,3 +14,7 @@ Once you have GameMaker installed on your machine, refer to the image below.
 ![imagen](https://user-images.githubusercontent.com/15959989/222956931-7ab6c2d0-846b-46b4-b7a5-61a81529dcb6.png)
 
 You can download the files as a .ZIP file or you can directly clone the files into your machine if you use a Git Client. (I personally recommend using a Git Client to download the files)
+
+# __**OPENING THE FILES**__
+
+Once you extracted the contents of the .ZIP file, search up on the folder where you put the files and open up the .yyp file. (If you get an error when loading the project, you may need to redownload the .ZIP file and extract again.)
