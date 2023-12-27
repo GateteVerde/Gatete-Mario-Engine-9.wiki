@@ -18,3 +18,5 @@ You can download the files as a .ZIP file or you can directly clone the files in
 # __**OPENING THE FILES**__
 
 Once you extracted the contents of the .ZIP file, search up on the folder where you put the files and open up the .yyp file. (If you get an error when loading the project, you may need to redownload the .ZIP file and extract again.)
+
+![image](https://github.com/GateteVerde/Gatete-Mario-Engine-9/assets/15959989/cba3e94d-798b-42d6-bf52-614720426277)
